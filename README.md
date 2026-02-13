@@ -240,6 +240,3 @@ For issues, questions, or suggestions:
 2. Create a new issue with detailed description
 3. Include browser and error information
 
----
-
-**⚠️ Important Reminder**: This repository has had sensitive Firebase credentials masked. Always protect your API keys and never commit them to version control!
